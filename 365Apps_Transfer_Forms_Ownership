@@ -1,0 +1,14 @@
+########
+Method to transfer Microsoft Forms Ownership:
+
+########
+Pre-requisite:
+1. You need "Office Apps Administrator" role on Entra ID.
+2. The user should exist in the tenant (Blocked or in Deleted Users, at least)
+
+########
+2. How to do?
+
+- Copy/past this URL in your browser, changing the target user address: "https://forms.cloud.microsoft/Pages/delegatepage.aspx?originalowner=USER@DOMAIN.com"
+
+- Select the necessary Forms and MOVE it for the correct new owner.
