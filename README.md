@@ -1,2 +1,2 @@
-# PS_Microsoft_OfficeApps
-🟠 PowerShell scripts for Microsoft Office Apps
+# 🟠 PowerShell scripts for Microsoft Office Apps
+👤 User: Guilherme Pataro
